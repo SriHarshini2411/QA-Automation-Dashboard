@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>QA Dashboard</title>
+<style>
+body{margin:0;font-family:Segoe UI;background:linear-gradient(135deg,#1e3c72,#2a5298);}
+.header{padding:25px;color:white;text-align:center;}
+.container{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:30px;}
+.card{background:white;padding:25px;border-radius:15px;box-shadow:0 15px 40px rgba(0,0,0,.2);text-align:center;}
+button{padding:12px 20px;border:none;border-radius:8px;background:#1e3c72;color:white;font-size:16px;cursor:pointer;}
+.flow{background:white;margin:30px;padding:20px;border-radius:15px;}
+.step{display:inline-block;background:#e0e7ff;padding:15px;border-radius:10px;margin:10px;}
+</style>
+</head>
+<body>
+<div class="header"><h1>Enterprise QA Automation Dashboard</h1><p>HCLTech QA Framework</p></div>
+<div class="container">
+<div class="card"><h3>View Report</h3><button onclick="location.href='report.html'">Open Report</button></div>
+<div class="card"><h3>View Logs</h3><button onclick="location.href='execution.log'">Open Logs</button></div>
+<div class="card"><h3>Login UI</h3><button onclick="location.href='login_dashboard.html'">Open App</button></div>
+</div>
+<div class="flow">
+<h2>Test Flow</h2>
+<div class="step">Login Page</div><div class="step">Valid Login</div><div class="step">Invalid Login</div><div class="step">Forgot Password</div><div class="step">Assertions</div><div class="step">Report</div>
+</div>
+</body>
+</html>
